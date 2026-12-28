@@ -3,6 +3,7 @@
 [All game policies](https://nzcoderguy.github.io/privacy/)
 
 - [Critter Hotel](https://nzcoderguy.github.io/privacy/#critter-hotel)
+- [Low Water](https://nzcoderguy.github.io/privacy/#low-water)
 
 ## Adding a game
 
