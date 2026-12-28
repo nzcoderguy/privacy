@@ -4,6 +4,7 @@
 
 - [Critter Hotel](https://nzcoderguy.github.io/privacy/#critter-hotel)
 - [Low Water](https://nzcoderguy.github.io/privacy/#low-water)
+- [Echoes of Blackwood](https://nzcoderguy.github.io/privacy/#echoes-of-blackwood)
 
 ## Adding a game
 
